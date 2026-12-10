@@ -179,7 +179,7 @@ MonoBehaviour:
   m_text: "\uC790\uB124\uC758 \uC9D1\uC774\uB124. \uD3B8\uD558\uAC8C \uC9C0\uB0B4\uC2DC\uAC8C."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0130a01aa16a6cc45b5e5180fc611f65, type: 2}
-  m_sharedMaterial: {fileID: 5790719120664080109, guid: 0130a01aa16a6cc45b5e5180fc611f65, type: 2}
+  m_sharedMaterial: {fileID: -8432829753712527329, guid: 0130a01aa16a6cc45b5e5180fc611f65, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -532,7 +532,7 @@ MonoBehaviour:
   m_text: "\uCD0C\uC7A5"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0130a01aa16a6cc45b5e5180fc611f65, type: 2}
-  m_sharedMaterial: {fileID: 5790719120664080109, guid: 0130a01aa16a6cc45b5e5180fc611f65, type: 2}
+  m_sharedMaterial: {fileID: -8432829753712527329, guid: 0130a01aa16a6cc45b5e5180fc611f65, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -726,14 +726,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Cutscene
   lines:
-  - speaker: "\uD559\uD68C\uC7A5"
-    text: "\uC548\uB155"
+  - speaker: "\uC5C4\uB9C8"
+    text: "\uACE1 \uAC00\uC57C\uACA0\uB2C8..? \uC544\uC9C1 \uC81C\uB300\uB85C \uB41C
+      \uACF5\uACA9\uB9C8\uBC95\uC774 \uC5C6\uC796\uB2C8.."
     portrait: {fileID: 0}
-  - speaker: d
-    text: "\u3147\u3147\u3147"
+  - speaker: "\uB098"
+    text: "\uAD1C\uCC2E\uC544\uC694. \uC5C4\uB9C8! \uB9C8\uD0D1\uC5D0 \uACF5\uBD80\uD558\uB7EC
+      \uAC00\uB294\uAC74\uB370\uC694 \u314E\u314E"
     portrait: {fileID: 0}
-  - speaker: d
-    text: "\u3147\u3147\u3147"
+  - speaker: "\uC544\uBE60"
+    text: "\uADF8\uB798\uADF8\uB798. \uC6B0\uB9AC \uD578\uB9AD\uC774 \uBC30\uC6B0\uB7EC
+      \uAC00\uACA0\uB2E4\uB294\uB370 \uBBFF\uACE0 \uBCF4\uB0B4\uC8FC\uC790\uACE0
+      \uC5EC\uBCF4!!"
+    portrait: {fileID: 0}
+  - speaker: "\uB098"
+    text: "\uADF8\uB7FC \uB2E4\uB140\uC624\uACA0\uC2B5\uB2C8\uB2E4!"
     portrait: {fileID: 0}
   picture: {fileID: 0}
   nameText: {fileID: 1212004492}
@@ -796,7 +803,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -415102756184737469, guid: 99399231c3f8705408e7bf56d093143c, type: 3}
+  m_Sprite: {fileID: 4520462488710919943, guid: 3fc6807289b6ae14f88baccec2186fd5, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
