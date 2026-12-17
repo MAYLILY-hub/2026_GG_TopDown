@@ -4,6 +4,7 @@ public class MagicProjectile : MonoBehaviour
 {
     public float speed = 10f;
     public float lifeTime = 2f;
+    public int damage = 1;
 
     [Tooltip("스프라이트 앞머리가 +X(오른쪽) 기준일 때 0, +Y(위) 기준이면 -90, -Y(아래) 기준이면 +90")]
     public float spriteAngleOffset = -90f;
@@ -40,6 +41,18 @@ public class MagicProjectile : MonoBehaviour
     void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Player")) return;
-        Destroy(gameObject);
+
+        Enemy enemy = other.GetComponent<Enemy>();
+        if (enemy != null)
+        {
+            enemy.TakeDamage(damage);
+            Destroy(gameObject);
+            return;
+        }
+
+        if (!other.isTrigger)
+        {
+            Destroy(gameObject);
+        }
     }
 }

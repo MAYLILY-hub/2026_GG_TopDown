@@ -12,6 +12,7 @@ public class TopDownPlayer : MonoBehaviour
     public DialogueBox dialogueBox;
 
     [Header("Ranged Attack (Magic)")]
+    public bool canUseMagic = false;     // 마법책 획득 전에는 false
     public GameObject magicPrefab;
     public Transform firePoint;        // 비워두면 플레이어 위치에서 발사
     public float fireCooldown = 0.25f;
@@ -29,6 +30,16 @@ public class TopDownPlayer : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         sr = GetComponent<SpriteRenderer>();
+
+        // 씬 이동 후에도 마법 해금 상태 유지
+        canUseMagic = GameData.canUseMagic;
+    }
+
+    // 책 획득 시 호출해 원거리 공격 해금
+    public void UnlockMagic()
+    {
+        canUseMagic = true;
+        GameData.canUseMagic = true;
     }
 
     void OnMove(InputValue value)
@@ -41,6 +52,7 @@ public class TopDownPlayer : MonoBehaviour
     void OnJump(InputValue value)
     {
         if (!value.isPressed) return;
+        if (!canUseMagic) return; // 책 획득 전에는 공격 불가
         if (dialogueBox != null && dialogueBox.isOpen) return;
         if (Time.time < nextFireTime) return;
         if (magicPrefab == null) return;
@@ -59,7 +71,7 @@ public class TopDownPlayer : MonoBehaviour
 
     void Update()
     {
-        if (dialogueBox.isOpen) { moveInput = Vector2.zero; }
+        if (dialogueBox != null && dialogueBox.isOpen) { moveInput = Vector2.zero; }
         rb.linearVelocity = moveInput * moveSpeed;
         if (facingDir.y > 0) { currentSprites = upSprites; }
         else if (facingDir.y < 0) { currentSprites = downSprites; }

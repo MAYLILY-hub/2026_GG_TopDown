@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: e55a42e46ba3f9a4ab4cc62465e1437d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8215670968572466919
+    second: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_0"
+  - first:
+      213: -1450100789456681231
+    second: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_1"
+  - first:
+      213: 3468064136512027122
+    second: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_2"
+  - first:
+      213: -824028357134076171
+    second: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_3"
+  - first:
+      213: 7141708173273648052
+    second: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_4"
+  - first:
+      213: 4972008758055630078
+    second: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_5"
+  - first:
+      213: -336444238125382981
+    second: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_6"
+  - first:
+      213: -7198133234265107154
+    second: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_7"
+  - first:
+      213: 6772108940233680456
+    second: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_8"
+  - first:
+      213: 9105561831891867193
+    second: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_9"
+  - first:
+      213: 6819366380962662062
+    second: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_10"
+  - first:
+      213: -3126677373033274650
+    second: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_11"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e65049a73de30270800000000000000
+      internalID: 8215670968572466919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_1"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6cbe3d30530ebe0800000000000000
+      internalID: -1450100789456681231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_2"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9321325f9012030800000000000000
+      internalID: 3468064136512027122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_3"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6bc2833967094f0800000000000000
+      internalID: -824028357134076171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_4"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbca75ceb17c1360800000000000000
+      internalID: 7141708173273648052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_5"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef479046f9f100540800000000000000
+      internalID: 4972008758055630078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_6"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb24fcb7fb5b45bf0800000000000000
+      internalID: -336444238125382981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_7"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25d1b5f5f71b1c90800000000000000
+      internalID: -7198133234265107154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_8"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84620e2733d5bfd50800000000000000
+      internalID: 6772108940233680456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_9"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93615462e347d5e70800000000000000
+      internalID: 9105561831891867193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_10"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6458ac79143ae50800000000000000
+      internalID: 6819366380962662062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_11"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2a91dbe7fcb94d0800000000000000
+      internalID: -3126677373033274650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0928dbe9c7258b1488c3bb621692dd68
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_0": 8215670968572466919
+      "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_1": -1450100789456681231
+      "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_10": 6819366380962662062
+      "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_11": -3126677373033274650
+      "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_2": 3468064136512027122
+      "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_3": -824028357134076171
+      "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_4": 7141708173273648052
+      "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_5": 4972008758055630078
+      "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_6": -336444238125382981
+      "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_7": -7198133234265107154
+      "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_8": 6772108940233680456
+      "NPC\uCE90\uB9AD\uD130 \uC2DC\uD2B8 1_9": 9105561831891867193
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

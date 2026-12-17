@@ -7,8 +7,14 @@ public static class GameData
     public static int attack = 2;
     public static int potions = 0;
     public static int keys = 0;
+    public static bool canUseMagic = false;
+
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-    static void Init() { Reset(); }
+    static void Init()
+    {
+        Reset();
+        canUseMagic = false;
+    }
 
     public static void Reset()
     {

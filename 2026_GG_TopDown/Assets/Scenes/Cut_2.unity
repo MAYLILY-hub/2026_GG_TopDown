@@ -726,14 +726,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Cutscene
   lines:
-  - speaker: "\uD559\uD68C\uC7A5"
-    text: "\uC548\uB155"
-    portrait: {fileID: 0}
-  - speaker: d
-    text: "\u3147\u3147\u3147"
-    portrait: {fileID: 0}
-  - speaker: d
-    text: "\u3147\u3147\u3147"
+  - speaker: 
+    text: "\uAC78\uC5B4\uC62C\uB77C\uAC00\uB294\uC911..."
     portrait: {fileID: 0}
   picture: {fileID: 0}
   nameText: {fileID: 1212004492}
@@ -796,7 +790,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -415102756184737469, guid: 99399231c3f8705408e7bf56d093143c, type: 3}
+  m_Sprite: {fileID: 6549559062204096856, guid: 8a4f6672141f7c64c8eb7971a6657fc2, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
